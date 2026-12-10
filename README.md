@@ -55,8 +55,8 @@ lines, table rows and diagrams never get sliced in half.
 
 ## Editing — Glance Pro
 
-Reading is free forever, with no account to create. Editing is a one-time
-**$9.99** license with a **14-day trial**, no card needed.
+Reading is free forever, with no account to create. Editing requires a
+[one-time Glance Pro license](https://glance.md/#pro) after a **14-day trial**, no card needed.
 
 Click any block in the rendered page and type. There is no separate edit mode —
 you are formatting the document you are reading.
